@@ -25,6 +25,7 @@ class AppRoutes {
   static const String cart = '/home/cart';
   static const String orders = '/home/orders';
   static const String profile = '/home/profile';
+  static const String chat = '/home/chat';
 }
 
 /// Builds the router bound to [auth] (Goal 02).
@@ -89,6 +90,10 @@ GoRouter createAppRouter(AuthController auth) {
           GoRoute(
             path: 'profile',
             builder: (_, __) => const ProfileScreen(),
+          ),
+          GoRoute(
+            path: 'chat',
+            builder: (_, __) => const ChatScreen(),
           ),
         ],
       ),
